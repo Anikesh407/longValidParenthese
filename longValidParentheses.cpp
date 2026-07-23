@@ -6,9 +6,9 @@ int longValidParentheses(string s) {
     st.push(-1);
 
     int ans =0;
-    int n = s.length();
+    int n =s.length();
 
-    for(int i=0; i<n; i++){
+    for(int i=0;i<n;i++){
         if (s[i]=='(' ) {
             st.push(i);
         } else {
